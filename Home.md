@@ -1,1 +1,4 @@
-Welcome to the C.RCI wiki!
+
+**Sistemas de red contra incendio**
+
+Este curso esta diseñado para 
