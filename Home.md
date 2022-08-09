@@ -1,11 +1,12 @@
+<div align="center">
+ <br><b> Sistemas de redes contra incendio. </b><br> Conceptos generales y complementos.<br><br>
+</div>
 
-**Sistemas de red contra incendio**
 
-# Sección01 
+## Sección 1 - Conceptos generales y complementos
 
-Este curso esta diseñado para 
+En esta sección se presentan las definiciones principales necesarias para el curso, tipos de redes y sistemas complementarios para la red contra incendio como extintores, señalización y automatización. 
 
-## Subsección01
-
-| Prueba 1    | Prueba 2                                           | Prueba 3                                    | Prueba 4 |
-|-------------|:------------------------------------------------------|--------------------------------------------|:-----:|
+| Actividad                                                  | Alcance                                                        |
+|:-----------------------------------------------------------|:---------------------------------------------------------------|
+|Bienvenida, introducción general y objetivos                |
