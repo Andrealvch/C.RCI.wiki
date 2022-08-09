@@ -26,8 +26,20 @@ En esta sección se explicarán los diferentes sistemas de redes contra incendio
 
 >Se identifican los sistemas de redes 
 
-| [Sección 2](https://github.com/Andrealvch/C.RCI/tree/main/Section02) |
-|----------------------------------------------------------------------|
+| Actividad                                                                                                        | Alcance |
+|:-----------------------------------------------------------------------------------------------------------------|:--------|
+| Norma para la Instalación de Sistemas de Rociadores - NFPA 13                                                    |         |
+| Estándar para Espumas Contra Incendios - NFPA 11                                                                 |         |
+| Norma sobre Sistemas Extintores de Dióxido de Carbono - NFPA 12                                                  |         |
+| Norma para Sistemas Fijos Aspersores de Agua para Protección Contra Incendios - NFPA 15                          |         |
+| Norma para la Instalación de Sistemas de Rociadores de Agua - Espuma y Pulverizadores de Agua - Espuma - NFPA 16 |         |
+| Norma para Sistemas Extintores con Productos Químicos Húmedos - NFPA 17A                                         |         |
+| Norma sobre Sistemas de Protección contra Incendios de Agua Nebulizada - NFPA 750                                |         |
+| Estándar sobre Sistemas de Extinción mediante Agentes Limpios - NFPA 2001                                        |         |
+
+
+| [Sección 2](https://github.com/Andrealvch/C.RCI/tree/main/Section02)                                             |
+| ----------------------------------------------------------------------                                           |
 
 # Sección 3 - Diseño de las redes
 
