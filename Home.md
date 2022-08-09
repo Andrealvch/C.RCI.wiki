@@ -18,4 +18,7 @@ En esta sección se presentan las definiciones principales necesarias para el cu
 
 # Sección 2 - Sistemas de redes, generalidades y aplicación
 
-En esta sección se explicarán los diferentes sistemas de  
+En esta sección se explicarán los diferentes sistemas de redes contra incendio, presentando las normas generales para cada uno, sus generalidades, los compuestos principales, los componentes de la red y los lugares de aplicación.
+
+![C.RCI](https://github.com/Andrealvch/C.RCI/blob/6b76ba834e285528a118df9cf872eb4359ac6e3e/Section01/.graph/Sistemas%20de%20redes.vsdx)
+>Se identifican las 
