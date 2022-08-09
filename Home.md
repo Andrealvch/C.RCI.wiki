@@ -24,5 +24,12 @@ En esta sección se explicarán los diferentes sistemas de redes contra incendio
   <img src="https://github.com/Andrealvch/C.RCI/blob/6b76ba834e285528a118df9cf872eb4359ac6e3e/Section01/.graph/Sistemas%20de%20redes.svg" width="1000px">
 </div>
 
+>Se identifican los sistemas de redes 
 
->Se identifican las 
+| [Sección 2](https://github.com/Andrealvch/C.RCI/tree/main/Section02) |
+|----------------------------------------------------------------------|
+
+# Sección 3 - Diseño de las redes
+
+Se explica el paso a paso del diseño para cada tipo de red con base en su normativa.
+
