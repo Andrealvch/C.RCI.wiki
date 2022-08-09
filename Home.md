@@ -33,3 +33,32 @@ En esta sección se explicarán los diferentes sistemas de redes contra incendio
 
 Se explica el paso a paso del diseño para cada tipo de red con base en su normativa.
 
+| Actividad                                       | Alcance                   |
+|:------------------------------------------------|:--------------------------|
+| NFPA 13                                         | Para diseñar el sistema de red contra incendio de agua, se utiliza la norma NFPA 13 en el que muestra el paso a paso con las condiciones inciiales para luego realizar el cálculo hidráulico, trazado de la red en planta y de destalles.|
+| NFPA 11                                         | En el diseño de sistemas de red con espuma se utiliza la NFPA 11 |
+| NFPA 12                                         |                                                                              |
+| NFPA 15                                         |                              |
+| NFPA 16                                         |                           |
+| NFPA 17A                                        |                                 |
+| NFPA 750                                        |                                  |
+| NFPA 2001                                       |                                 |
+
+# Sección 4 - Materiales para construcción para sistemas de agua 
+
+
+# Sección 5 - Normas Adicionales 
+
+# Sección 6 - Ejemplo diseño de sistemas de red 
+
+| Actividad   | Alcance |
+|:------------|:--------|
+| NFPA 13     |         |
+| NFPA 11     |         |
+| NFPA 12     |         |
+| NFPA 15     |         |
+| NFPA 16     |         |
+| NFPA 17A    |         |
+| NFPA 750    |         |
+| NFPA 2001   |         |                
+
