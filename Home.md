@@ -16,6 +16,6 @@ En esta sección se presentan las definiciones principales necesarias para el cu
 | Señalización (ISO 7010)                                    | La norma técnica ISO 7010 define los símbolos gráficos sobre las señales de peligro y advertencia, incluyendo las salidas de emergencia y las señales de seguridad.|
 | Automatización (NFPA 731)                                  | La Norma para la Instalación de Sistemas Electrónicos de Seguridad en Establecimientos - NFPA 731, estable los criterios para asegurar la calidad y confiabilidad de las instalaciones de los sistemas de seguridad complementándolo con la tecnología.|
 
-# Sección 2 - sistemas de redes, generalidades y aplicación
+# Sección 2 - Sistemas de redes, generalidades y aplicación
 
-
+En esta sección se explicarán los diferentes sistemas de  
