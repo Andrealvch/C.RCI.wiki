@@ -7,14 +7,14 @@
 
 En esta sección se presentan las definiciones principales necesarias para el curso, tipos de redes y sistemas complementarios para la red contra incendio como extintores, señalización y automatización. 
 
-| Actividad                                                  | Alcance                                                        |
-|:-----------------------------------------------------------|:---------------------------------------------------------------|
-| Bienvenida, introducción general y objetivos               | En esta clase se expone la introducción general del curso, definiendo los objetivos generales.|
-| Definiciones                                               | Se abordan las definiciones básicas para comprender fácilmente la terminología usada en este curso.|
-| Sistemas de redes                                          | Se mencionan los diferentes sistemas de redes contra incendio con su respectiva norma.|
-| Extintores (NFPA 10)                                       | Se aborda la Norma para Extintores Portátiles Contra Incendio - NFPA 10, indicando las estipulaciones previstas para la selección, instalación, inspección, mantenimiento y pruebas de estos equipos.|
-| Señalización (ISO 7010)                                    | La norma técnica ISO 7010 define los símbolos gráficos sobre las señales de peligro y advertencia, incluyendo las salidas de emergencia y las señales de seguridad.|
-| Automatización (NFPA 731)                                  | La Norma para la Instalación de Sistemas Electrónicos de Seguridad en Establecimientos - NFPA 731, estable los criterios para asegurar la calidad y confiabilidad de las instalaciones de los sistemas de seguridad complementándolo con la tecnología.|
+| Actividad                                             | Alcance                                                                                                                                                                                                                                                 |
+|:------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Bienvenida, introducción general y objetivos          | En esta clase se expone la introducción general del curso, definiendo los objetivos generales.                                                                                                                                                          |
+| Definiciones                                          | Se abordan las definiciones básicas para comprender fácilmente la terminología usada en este curso.                                                                                                                                                     |
+| Sistemas de redes                                     | Se mencionan los diferentes sistemas de redes contra incendio con su respectiva norma.                                                                                                                                                                  |
+| Extintores (NFPA 10)                                  | Se aborda la Norma para Extintores Portátiles Contra Incendio - NFPA 10, indicando las estipulaciones previstas para la selección, instalación, inspección, mantenimiento y pruebas de estos equipos.                                                   |
+| Señalización (ISO 7010)                               | La norma técnica ISO 7010 define los símbolos gráficos sobre las señales de peligro y advertencia, incluyendo las salidas de emergencia y las señales de seguridad.                                                                                     |
+| Automatización (NFPA 731)                             | La Norma para la Instalación de Sistemas Electrónicos de Seguridad en Establecimientos - NFPA 731, estable los criterios para asegurar la calidad y confiabilidad de las instalaciones de los sistemas de seguridad complementándolo con la tecnología. |
 
 # Sección 2 - Sistemas de redes, generalidades y aplicación
 
@@ -33,16 +33,16 @@ En esta sección se explicarán los diferentes sistemas de redes contra incendio
 
 Se explica el paso a paso del diseño para cada tipo de red con base en su normativa.
 
-| Actividad                                       | Alcance                   |
-|:------------------------------------------------|:--------------------------|
-| NFPA 13                                         | Para diseñar el sistema de red contra incendio de agua, se utiliza la norma NFPA 13 en el que muestra el paso a paso con las condiciones inciiales para luego realizar el cálculo hidráulico, trazado de la red en planta y de destalles.|
-| NFPA 11                                         | En el diseño de sistemas de red con espuma se utiliza la NFPA 11 |
-| NFPA 12                                         |                                                                              |
-| NFPA 15                                         |                              |
-| NFPA 16                                         |                           |
-| NFPA 17A                                        |                                 |
-| NFPA 750                                        |                                  |
-| NFPA 2001                                       |                                 |
+| Actividad         | Alcance                                                                                                                                                                                                                                   |
+|:------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| NFPA 13           | Para diseñar el sistema de red contra incendio de agua, se utiliza la norma NFPA 13 en el que muestra el paso a paso con las condiciones inciiales para luego realizar el cálculo hidráulico, trazado de la red en planta y de destalles. |
+| NFPA 11           | En el diseño de sistemas de red con espuma se utiliza la NFPA 11                                                                                                                                                                          |
+| NFPA 12           |                                                                                                                                                                                                                                           |
+| NFPA 15           |                                                                                                                                                                                                                                           |
+| NFPA 16           |                                                                                                                                                                                                                                           |
+| NFPA 17A          |                                                                                                                                                                                                                                           |
+| NFPA 750          |                                                                                                                                                                                                                                           |
+| NFPA 2001         |                                                                                                                                                                                                                                           |
 
 # Sección 4 - Materiales para construcción para sistemas de agua 
 
