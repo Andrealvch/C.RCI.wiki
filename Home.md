@@ -58,6 +58,15 @@ Se explica el paso a paso del diseño para cada tipo de red con base en su norma
 
 # Sección 4 - Materiales de construcción para sistemas de agua 
 
+| Actividad               | Alcance |
+|:------------------------|:--------|
+| Línea ranurada - hierro dúctil |         |
+| Línea subterránea - C900 |              |
+| Línea aérea blazemaster - CPVC |         |
+| Accesorios ranurados y elementos de soporte |              |
+| Válvulas                   |                    |
+| Sistema de bombeo          |                    |
+| Rociadores                 |                    |
 
 # Sección 5 - Normas Adicionales 
 
