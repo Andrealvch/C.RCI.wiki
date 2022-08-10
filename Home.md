@@ -35,7 +35,7 @@ En esta sección se explicarán los diferentes sistemas de redes contra incendio
 | Norma para la Instalación de Sistemas de Rociadores de Agua - Espuma y Pulverizadores de Agua - Espuma - NFPA 16 | Se especifican las características y generalidades principales a tener en cuenta para el diseño de sistema agua-espuma, sus componentes, usos y aplicaciones                         |
 | Norma para Sistemas Extintores con Productos Químicos Húmedos - NFPA 17A                                         | Se especifican las características y generalidades principales a tener en cuenta para el diseño de sistema con productos químicos húmedos, sus componentes, usos y aplicaciones      |
 | Norma sobre Sistemas de Protección contra Incendios de Agua Nebulizada - NFPA 750                                | Se especifican las características y generalidades principales a tener en cuenta para el diseño de sistema con agua nebulizada, sus componentes, usos y aplicaciones                 |
-| Estándar sobre Sistemas de Extinción mediante Agentes Limpios - NFPA 2001                                        | Se especifican las características y generalidades principales a tener en cuenta para el diseño de sistema con agentes limpios, sus componentes, usos y aplicaciones                 |
+| Estándar sobre Sistemas de Extinción mediante Agentes Limpios - NFPA 2001                                        | Se especifican las características y generalidades principales a tener en cuenta para el diseño de sistemas con agentes limpios, sus componentes, usos y aplicaciones                 |
 
 
 | [Sección 2](https://github.com/Andrealvch/C.RCI/tree/main/Section02)                                             |
@@ -47,7 +47,7 @@ Se explica el paso a paso del diseño para cada tipo de red con base en su norma
 
 | Actividad         | Alcance                                                                                                                                                                                                                                   |
 |:------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| NFPA 13           | Para diseñar el sistema de red contra incendio de agua, se utiliza la norma NFPA 13 en el que muestra el paso a paso con las condiciones inciiales para luego realizar el cálculo hidráulico, trazado de la red en planta y de destalles. |
+| NFPA 13           | Para diseñar el sistema de red contra incendio de agua, se utiliza la norma NFPA 13 en el que muestra el paso a paso con las condiciones iniciales para luego realizar el cálculo hidráulico, trazado de la red en planta y de detalles. |
 | NFPA 11           | En el diseño de sistemas de red con espuma se utiliza la NFPA 11                                                                                                                                                                          |
 | NFPA 12           |                                                                                                                                                                                                                                           |
 | NFPA 15           |                                                                                                                                                                                                                                           |
@@ -56,10 +56,11 @@ Se explica el paso a paso del diseño para cada tipo de red con base en su norma
 | NFPA 750          |                                                                                                                                                                                                                                           |
 | NFPA 2001         |                                                                                                                                                                                                                                           |
 
-# Sección 4 - Materiales para construcción para sistemas de agua 
+# Sección 4 - Materiales de construcción para sistemas de agua 
 
 
 # Sección 5 - Normas Adicionales 
+
 
 # Sección 6 - Ejemplo diseño de sistemas de red 
 
