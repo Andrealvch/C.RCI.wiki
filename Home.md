@@ -7,15 +7,14 @@
 
 En esta sección se presentan las definiciones principales necesarias para el curso, tipos de redes y sistemas complementarios para la red contra incendio como extintores, señalización y automatización. 
 
-| Actividad                                             | Alcance                                                                                                                                                                                                                                                 |
-|:------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Bienvenida, introducción general y objetivos          | En esta clase se expone la introducción general del curso, definiendo los objetivos generales.                                                                                                                                                          |
-| Definiciones                                          | Se abordan las definiciones básicas para comprender fácilmente la terminología usada en este curso.                                                                                                                                                     |
-| Sistemas de redes                                     | Se mencionan los diferentes sistemas de redes contra incendio con su respectiva norma.                                                                                                                                                                  |
-| Normas Colombianas            |                                         | 
-| Extintores (NFPA 10)                                  | Se aborda la Norma para Extintores Portátiles Contra Incendio - NFPA 10, indicando las estipulaciones previstas para la selección, instalación, inspección, mantenimiento y pruebas de estos equipos.                                                   |
-| Señalización (ISO 7010)                               | La norma técnica ISO 7010 define los símbolos gráficos sobre las señales de peligro y advertencia, incluyendo las salidas de emergencia y las señales de seguridad.                                                                                     |
-| Automatización (NFPA 731)                             | La Norma para la Instalación de Sistemas Electrónicos de Seguridad en Establecimientos - NFPA 731, estable los criterios para asegurar la calidad y confiabilidad de las instalaciones de los sistemas de seguridad complementándolo con la tecnología. |
+| Actividad                                                                            | Alcance                                                                                                                                                                                                                                                 |
+|:-------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Bienvenida, introducción general y objetivos                                         | En esta clase se expone la introducción general del curso, definiendo los objetivos generales.                                                                                                                                                          |
+| [Definiciones](https://github.com/Andrealvch/C.RCI/tree/main/Section01/Definiciones) | Se abordan las definiciones básicas para comprender fácilmente la terminología usada en este curso.                                                                                                                                                     |
+| Sistemas de redes                                                                    | Se mencionan los diferentes sistemas de redes contra incendio con su respectiva norma.                                                                                                                                                                  |
+| Extintores (NFPA 10)                                                                 | Se aborda la Norma para Extintores Portátiles Contra Incendio - NFPA 10, indicando las estipulaciones previstas para la selección, instalación, inspección, mantenimiento y pruebas de estos equipos.                                                   |
+| Señalización (ISO 7010)                                                              | La norma técnica ISO 7010 define los símbolos gráficos sobre las señales de peligro y advertencia, incluyendo las salidas de emergencia y las señales de seguridad.                                                                                     |
+| Automatización (NFPA 731)                                                            | La Norma para la Instalación de Sistemas Electrónicos de Seguridad en Establecimientos - NFPA 731, estable los criterios para asegurar la calidad y confiabilidad de las instalaciones de los sistemas de seguridad complementándolo con la tecnología. |
 
 # Sección 2 - Sistemas de redes, generalidades y aplicación
 
@@ -36,19 +35,19 @@ En esta sección se explicarán los diferentes sistemas de redes contra incendio
 | Norma para la Instalación de Sistemas de Rociadores de Agua - Espuma y Pulverizadores de Agua - Espuma - NFPA 16 | Se especifican las características y generalidades principales a tener en cuenta para el diseño de sistema agua-espuma, sus componentes, usos y aplicaciones                         |
 | Norma para Sistemas Extintores con Productos Químicos Húmedos - NFPA 17A                                         | Se especifican las características y generalidades principales a tener en cuenta para el diseño de sistema con productos químicos húmedos, sus componentes, usos y aplicaciones      |
 | Norma sobre Sistemas de Protección contra Incendios de Agua Nebulizada - NFPA 750                                | Se especifican las características y generalidades principales a tener en cuenta para el diseño de sistema con agua nebulizada, sus componentes, usos y aplicaciones                 |
-| Estándar sobre Sistemas de Extinción mediante Agentes Limpios - NFPA 2001                                        | Se especifican las características y generalidades principales a tener en cuenta para el diseño de sistemas con agentes limpios, sus componentes, usos y aplicaciones                 |
+| Estándar sobre Sistemas de Extinción mediante Agentes Limpios - NFPA 2001                                        | Se especifican las características y generalidades principales a tener en cuenta para el diseño de sistema con agentes limpios, sus componentes, usos y aplicaciones                 |
 
 
 | [Sección 2](https://github.com/Andrealvch/C.RCI/tree/main/Section02)                                             |
 | ----------------------------------------------------------------------                                           |
 
-# Sección 3 - Diseño del sistema. Consideraciones
+# Sección 3 - Diseño de las redes
 
 Se explica el paso a paso del diseño para cada tipo de red con base en su normativa.
 
 | Actividad         | Alcance                                                                                                                                                                                                                                   |
 |:------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| NFPA 13           | Para diseñar el sistema de red contra incendio de agua, se utiliza la norma NFPA 13 en el que muestra el paso a paso con las condiciones iniciales para luego realizar el cálculo hidráulico, trazado de la red en planta y de detalles. |
+| NFPA 13           | Para diseñar el sistema de red contra incendio de agua, se utiliza la norma NFPA 13 en el que muestra el paso a paso con las condiciones inciiales para luego realizar el cálculo hidráulico, trazado de la red en planta y de destalles. |
 | NFPA 11           | En el diseño de sistemas de red con espuma se utiliza la NFPA 11                                                                                                                                                                          |
 | NFPA 12           |                                                                                                                                                                                                                                           |
 | NFPA 15           |                                                                                                                                                                                                                                           |
@@ -57,20 +56,10 @@ Se explica el paso a paso del diseño para cada tipo de red con base en su norma
 | NFPA 750          |                                                                                                                                                                                                                                           |
 | NFPA 2001         |                                                                                                                                                                                                                                           |
 
-# Sección 4 - Materiales de construcción para sistemas de agua 
+# Sección 4 - Materiales para construcción para sistemas de agua 
 
-| Actividad               | Alcance |
-|:------------------------|:--------|
-| Línea ranurada - hierro dúctil |         |
-| Línea subterránea - C900 |              |
-| Línea aérea blazemaster - CPVC |         |
-| Accesorios ranurados y elementos de soporte |              |
-| Válvulas                   |                    |
-| Sistema de bombeo          |                    |
-| Rociadores                 |                    |
 
 # Sección 5 - Normas Adicionales 
-
 
 # Sección 6 - Ejemplo diseño de sistemas de red 
 
